@@ -1,4 +1,4 @@
-=== Product Attributes Display ===
+=== Product Attributes Display for WooCommerce ===
 Contributors: pluginskart
 Tags: woocommerce, product attributes, blocks, product collection, site editor
 Requires at least: 6.5
@@ -13,7 +13,7 @@ Show WooCommerce product attributes like color, width, size, or material anywher
 
 == Description ==
 
-**Product Attributes Display** adds a lightweight block that shows the value of any WooCommerce product attribute, right where you want it in your block theme.
+**Product Attributes Display for WooCommerce** adds a lightweight block that shows the value of any WooCommerce product attribute, right where you want it in your block theme.
 
 By default, WooCommerce only lists attributes in the "Additional information" tab. With this plugin you can place individual attributes, such as *Color: Walnut, Natural Oak, Black* or *Width: 60, 90, 120 cm*, directly under the product title or price, inside product grids, or anywhere else in the Site Editor.
 
@@ -52,7 +52,7 @@ Create or reuse attributes under **Products → Attributes**, or add custom attr
 
 1. Make sure WooCommerce is installed and activated.
 2. In your WordPress dashboard, go to **Plugins → Add New Plugin**.
-3. Search for "Product Attributes Display".
+3. Search for "Product Attributes Display for WooCommerce".
 4. Click **Install Now**, then **Activate**.
 
 = Manual installation =
@@ -129,7 +129,7 @@ Yes. All strings use the `product-attributes-display` text domain.
 == Changelog ==
 
 = 1.0.1 =
-* Renamed plugin to "Product Attributes Display".
+* Renamed plugin to "Product Attributes Display for WooCommerce".
 * Main plugin file renamed. Please reactivate the plugin after updating.
 
 = 1.0.0 =

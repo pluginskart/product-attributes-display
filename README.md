@@ -1,4 +1,4 @@
-# Product Attributes Display
+# Product Attributes Display for WooCommerce
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![WordPress](https://img.shields.io/badge/WordPress-6.5%2B-21759b)
@@ -38,7 +38,7 @@ A block theme (or a theme that supports block templates) is required to place th
 
 **From WordPress.org**
 
-1. Go to **Plugins → Add New Plugin** and search for "Product Attributes Display".
+1. Go to **Plugins → Add New Plugin** and search for "Product Attributes Display for WooCommerce".
 2. Click **Install Now**, then **Activate**.
 
 **From source**
@@ -103,7 +103,7 @@ Example output for a block with the prefix `Width: ` and the suffix ` cm`:
 ## Changelog
 
 ### 1.0.1
-* Renamed plugin to "Product Attributes Display".
+* Renamed plugin to "Product Attributes Display for WooCommerce".
 * Main plugin file renamed. Please reactivate the plugin after updating.
 
 ### 1.0.0

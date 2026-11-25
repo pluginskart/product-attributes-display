@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       Product Attributes Display
+ * Plugin Name:       Product Attributes Display for WooCommerce
  * Plugin URI:        https://github.com/pluginskart/pkart-product-attributes-display
  * Description:       Displays WooCommerce product attributes inside product blocks.
  * Version:           1.0.1

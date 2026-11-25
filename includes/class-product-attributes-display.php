@@ -1,6 +1,6 @@
 <?php
 /**
- * Product Attributes Display class.
+ * Product Attributes Display for WooCommerce class.
  *
  * @package Pkart\ProductAttributesDisplay
  */
@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * Product Attributes Display.
+ * Product Attributes Display for WooCommerce.
  */
 class Product_Attributes_Display {
 
