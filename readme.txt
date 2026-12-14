@@ -58,7 +58,7 @@ Create or reuse attributes under **Products → Attributes**, or add custom attr
 = Manual installation =
 
 1. Download the plugin ZIP file.
-2. Go to **Plugins → Add New Plugin → Upload Plugin** and upload the ZIP file, or extract it and upload the `product-attributes-display` folder to `/wp-content/plugins/`.
+2. Go to **Plugins → Add New Plugin → Upload Plugin** and upload the ZIP file, or extract it and upload the `pkart-product-attributes-display` folder to `/wp-content/plugins/`.
 3. Activate the plugin from **Plugins → Installed Plugins**.
 
 = After activation =
@@ -116,10 +116,6 @@ No. The block is rendered on the server, loads no front-end JavaScript, and does
 
 Yes. The plugin declares compatibility with High-Performance Order Storage and the Cart and Checkout blocks. It does not read or write order data.
 
-= Is the plugin translation-ready? =
-
-Yes. All strings use the `product-attributes-display` text domain.
-
 == Screenshots ==
 
 1. Block variations for each global WooCommerce attribute in the Site Editor, with Attribute slug, Prefix, and Suffix settings in the block sidebar.
@@ -128,8 +124,11 @@ Yes. All strings use the `product-attributes-display` text domain.
 
 == Changelog ==
 
-= 1.0.1 =
+= 1.0.2 =
 * Renamed plugin to "Product Attributes Display for WooCommerce".
+* Fixed: Changed the text domain to `pkart-product-attributes-display` to match the plugin slug.
+
+= 1.0.1 =
 * Main plugin file renamed. Please reactivate the plugin after updating.
 
 = 1.0.0 =

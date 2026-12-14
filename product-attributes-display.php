@@ -11,7 +11,7 @@
  * Author URI:        https://pluginskart.com
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain:       product-attributes-display
+ * Text Domain:       pkart-product-attributes-display
  *
  * WC requires at least: 8.0
  * WC tested up to:      10.7

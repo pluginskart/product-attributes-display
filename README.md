@@ -104,6 +104,7 @@ Example output for a block with the prefix `Width: ` and the suffix ` cm`:
 
 ### 1.0.2
 * Renamed plugin to "Product Attributes Display for WooCommerce".
+* Fixed: Changed the text domain to `pkart-product-attributes-display` to match the plugin slug.
 
 ### 1.0.1
 * Main plugin file renamed. Please reactivate the plugin after updating.
